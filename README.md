@@ -35,7 +35,7 @@ node free-music/tools/get.mjs get music/lofi/first-snow --to public/audio --from
 </div>
 
 ```bash
-curl -fsSLO https://raw.githubusercontent.com/seyedpouramir/alvana-audio/main/tools/get.mjs
+curl -fsSLO https://raw.githubusercontent.com/amirxafz/free-music/main/tools/get.mjs
 node get.mjs search ووش نرم
 node get.mjs get sfx/whoosh/soft-short music/lofi/blue-skies
 node get.mjs credits

@@ -18,7 +18,7 @@
 ## 🤖 استفاده با Claude
 به Claude این را بگو:
 
-> برای این ویدیو از کتابخانه‌ی صدای https://github.com/seyedpouramir/alvana-audio موزیک و افکت بردار. اول راهنمای USAGE.md را بخوان و فقط فایل‌های لازم را با `tools/get.mjs` دانلود کن.
+> برای این ویدیو از کتابخانه‌ی صدای https://github.com/amirxafz/free-music موزیک و افکت بردار. اول راهنمای USAGE.md را بخوان و فقط فایل‌های لازم را با `tools/get.mjs` دانلود کن.
 
 برای Claude Code بهتر است skill را نصب کنی تا خودش همیشه بداند: پوشه‌ی [`skill/free-music`](skill/free-music) را در `.claude/skills/` پروژه‌ات کپی کن.
 
@@ -26,7 +26,7 @@
 </div>
 
 ```bash
-curl -fsSLO https://raw.githubusercontent.com/seyedpouramir/alvana-audio/main/tools/get.mjs
+curl -fsSLO https://raw.githubusercontent.com/amirxafz/free-music/main/tools/get.mjs
 node get.mjs search ووش نرم
 node get.mjs get sfx/whoosh/soft-short music/lofi/blue-skies
 node get.mjs credits

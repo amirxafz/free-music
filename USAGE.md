@@ -4,7 +4,7 @@ Written for Claude (and for people who edit by hand). Everything here is free to
 
 ## 1. Quick start
 ```bash
-curl -fsSLO https://raw.githubusercontent.com/seyedpouramir/alvana-audio/main/tools/get.mjs
+curl -fsSLO https://raw.githubusercontent.com/amirxafz/free-music/main/tools/get.mjs
 node get.mjs list                                   # categories and moods with counts
 node get.mjs search whoosh soft --max 5             # Persian works too: node get.mjs search ووش
 node get.mjs get sfx/whoosh/soft-short music/lofi/blue-skies   # → public/audio/…
@@ -79,7 +79,7 @@ const { fps } = useVideoConfig();
 
 ## 7. Mixing with `tools/mix.mjs` (ffmpeg)
 ```bash
-curl -fsSLO https://raw.githubusercontent.com/seyedpouramir/alvana-audio/main/tools/mix.mjs
+curl -fsSLO https://raw.githubusercontent.com/amirxafz/free-music/main/tools/mix.mjs
 node mix.mjs mix.json --video out/silent.mp4 --final out/final.mp4
 node mix.mjs mix.json --stems        # check: voice ≈ −21, music ≈ −31, effects ≈ −38 LUFS
 ```
@@ -99,7 +99,7 @@ node mix.mjs mix.json --stems        # check: voice ≈ −21, music ≈ −31, 
 
 ## 9. Your own private packs
 ```bash
-curl -fsSLO https://raw.githubusercontent.com/seyedpouramir/alvana-audio/main/tools/index-local.mjs
+curl -fsSLO https://raw.githubusercontent.com/amirxafz/free-music/main/tools/index-local.mjs
 node index-local.mjs "D:/My Sound Packs" --level      # → public/audio/.free-music/local-index.json + levelled copies
 node get.mjs search whoosh                           # your files appear marked LOCAL
 ```

@@ -31,4 +31,4 @@ node <kit>/free-music/tools/get.mjs credits --to public/audio   # → public/aud
 6. Licences: CC0 needs no credit; `music/corporate/*` is CC BY 4.0 — credit required. Never upload the user's private packs anywhere (index them with `tools/index-local.mjs`).
 
 ## Source
-The files come from the public library at `https://github.com/seyedpouramir/alvana-audio` (that slug stays in `tools/get.mjs` only so online downloads keep working). Credits and licences: `CREDITS.md`.
+The files come from the public library at `https://github.com/amirxafz/free-music` (that slug stays in `tools/get.mjs` only so online downloads keep working). Credits and licences: `CREDITS.md`.

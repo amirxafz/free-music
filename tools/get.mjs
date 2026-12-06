@@ -19,9 +19,9 @@ import path from "node:path";
 import os from "node:os";
 import { spawnSync } from "node:child_process";
 
-// Upstream slug stays as the real repository name so online downloads keep working;
-// the local copy of the library (--from) is the normal route and needs no network.
-const REPO = { owner: "seyedpouramir", repo: "alvana-audio", branch: "main" };
+// Online mode reads from this repository; the local copy of the library (--from) is the normal
+// route and needs no network at all.
+const REPO = { owner: "amirxafz", repo: "free-music", branch: "main" };
 const RAW = (f) => `https://raw.githubusercontent.com/${REPO.owner}/${REPO.repo}/${REPO.branch}/${f}`;
 const GIT = `https://github.com/${REPO.owner}/${REPO.repo}.git`;
 
